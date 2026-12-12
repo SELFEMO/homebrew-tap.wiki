@@ -1,16 +1,16 @@
-**English** · [简体中文](https://github.com/SELFEMO/homebrew-tap/wiki/Publishing-and-Maintenance-zh-CN) · [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog)
+**English** · [简体中文](https://github.com/SELFEMO/homebrew-tap/wiki/Publishing-and-Maintenance-zh-CN) · [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software)
 
 # Publishing and maintenance
 
 ## Publish from the application repository
 
-The application owns its release assets and Ruby definitions. The tap hosts the definitions and generates the [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog). Configure `HOMEBREW_TAP_TOKEN` in the application repository with Contents read/write access limited to the tap and permission to push to its default branch. Never copy it into documentation or logs.
+The application owns its release assets and Ruby definitions. The tap hosts the definitions and generates the [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software). Configure `HOMEBREW_TAP_TOKEN` in the application repository with Contents read/write access limited to the tap and permission to push to its default branch. Never copy it into documentation or logs.
 
 1. Create a draft release for the commit containing the intended workflow. For these projects use `release-vX.Y.Z` with the product version.
 2. Upload all intended installers under the exact names expected by the workflow. Wait for every upload to finish and confirm the SHA-256 digests are available.
 3. Publish the release with the prerelease option off. Check the application’s Homebrew job and its push step.
 4. Inspect the files that arrived on [main](https://github.com/SELFEMO/homebrew-tap). Match the version, architecture, URLs and hashes to the release assets.
-5. Check [Update README](https://github.com/SELFEMO/homebrew-tap/actions/workflows/update-readme.yml) and both catalogs. Confirm installation separately before announcing availability.
+5. Check [Deploy Pages](https://github.com/SELFEMO/homebrew-tap/actions/workflows/deploy-pages.yml) and the English and Chinese versions of the website. Confirm installation separately before announcing availability.
 
 ## Application-specific rules
 
@@ -29,16 +29,18 @@ Uploading an asset after [release publication](https://docs.github.com/en/action
 
 Publish a lowercase token in `Casks/` or `Formula/`. Match the Cask token or Formula class to the filename. Include a literal version, description, homepage, release URL, digest and explicit OS and CPU constraints. Use the same token and repository across platforms for one product.
 
-The generator reads Ruby as text. Complex conditions may appear as unknown and receive no platform install command. Review the linked definition. Add optional Chinese descriptions to `translations` in the script. Without a translation the original description remains visible.
+The generator reads Ruby as text. Complex conditions may prevent an install command from appearing. Inspect the recipe and the parser in `scripts/catalog.mjs`. Add optional Chinese descriptions to `translations` there. Without a translation the original description remains visible.
 
 From the tap root run with Node.js 24
 
 ```sh
-node scripts/update-readme.mjs
+node scripts/build-pages.mjs --offline
 ```
 
-Keep manual prose outside the four paired comment regions. Changes to Ruby files or the generator trigger a serialized refresh on `main`. Only changed READMEs are committed using the tap’s `GITHUB_TOKEN`. Run the workflow manually on `main` if needed. Edit the independent Wiki only when guidance changes, updating both languages and the sidebar together.
+Open `docs/index.html` to preview the site. Offline builds skip release asset queries. The generated `docs/catalog.js` is ignored by Git.
+
+Use **GitHub Actions** as the Pages source. Changes to recipes, site files or the catalog scripts on `main` trigger **Deploy Pages**. It queries the matching release tags and publishes the site. If assets change without a recipe update, run that workflow manually on `main`. Both READMEs and the independent Wiki are edited by hand when instructions change.
 
 ---
 
-[Documentation](https://github.com/SELFEMO/homebrew-tap/wiki/Home) · [Getting started](https://github.com/SELFEMO/homebrew-tap/wiki/Getting-Started) · [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)
+[Documentation](https://github.com/SELFEMO/homebrew-tap/wiki/Home) · [Getting started](https://github.com/SELFEMO/homebrew-tap/wiki/Getting-Started) · [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)

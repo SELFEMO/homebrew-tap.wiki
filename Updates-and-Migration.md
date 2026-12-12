@@ -1,10 +1,10 @@
-**English** · [简体中文](https://github.com/SELFEMO/homebrew-tap/wiki/Updates-and-Migration-zh-CN) · [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog)
+**English** · [简体中文](https://github.com/SELFEMO/homebrew-tap/wiki/Updates-and-Migration-zh-CN) · [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software)
 
 # Updates and migration
 
 ## Manage one package
 
-Use the full name after `brew install` or `brew install --cask` in the [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog) in place of `ITEM`. Run `brew update` to refresh Homebrew and tap definitions. Choose the column for your installed package.
+Use the full name after `brew install` or `brew install --cask` in the [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software) in place of `ITEM`. Run `brew update` to refresh Homebrew and tap definitions. Choose the column for your installed package.
 
 | Task | Cask | Formula |
 | --- | --- | --- |
@@ -37,9 +37,9 @@ brew uninstall --formula selfemo/clipanchor/clipanchor
 
 **Do not add `--zap`.** It can delete the ClipAnchor data folder and login agent on macOS.
 
-4. If no other installed packages need the old tap, run `brew untap selfemo/clipanchor`. Copy the new install command from the [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog).
+4. If no other installed packages need the old tap, run `brew untap selfemo/clipanchor`. Copy the new install command from the [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software).
 5. Start the app with the same data location. Check history, preferences, language packs, resources and login startup. If the history looks empty, quit and verify the active folder before restoring anything. Keep the backup until you have checked your data.
 
 ---
 
-[Documentation](https://github.com/SELFEMO/homebrew-tap/wiki/Home) · [Troubleshooting](https://github.com/SELFEMO/homebrew-tap/wiki/Troubleshooting) · [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)
+[Documentation](https://github.com/SELFEMO/homebrew-tap/wiki/Home) · [Troubleshooting](https://github.com/SELFEMO/homebrew-tap/wiki/Troubleshooting) · [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)

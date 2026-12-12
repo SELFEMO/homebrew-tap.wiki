@@ -1,4 +1,4 @@
-[English](https://github.com/SELFEMO/homebrew-tap/wiki/Linux-Guide) · **简体中文** · [软件目录](https://github.com/SELFEMO/homebrew-tap/blob/main/README.zh-CN.md#catalog)
+[English](https://github.com/SELFEMO/homebrew-tap/wiki/Linux-Guide) · **简体中文** · [软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)
 
 # Linux 使用指南
 
@@ -11,7 +11,7 @@ uname -m
 brew --prefix
 ```
 
-对照[软件目录](https://github.com/SELFEMO/homebrew-tap/blob/main/README.zh-CN.md#catalog)确认处理器架构，复制匹配的安装命令。安装 Formula 后，将 `ITEM` 换成完整软件名，用 `brew info --formula ITEM` 查看运行说明。
+对照[软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)确认处理器架构，复制匹配的安装命令。安装 Formula 后，将 `ITEM` 换成完整软件名，用 `brew info --formula ITEM` 查看运行说明。
 
 ## 启动 ClipAnchor
 
@@ -31,4 +31,4 @@ clipanchor
 
 ---
 
-[文档首页](https://github.com/SELFEMO/homebrew-tap/wiki/Home-zh-CN) · [更新与迁移](https://github.com/SELFEMO/homebrew-tap/wiki/Updates-and-Migration-zh-CN) · [软件目录](https://github.com/SELFEMO/homebrew-tap/blob/main/README.zh-CN.md#catalog) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)
+[文档首页](https://github.com/SELFEMO/homebrew-tap/wiki/Home-zh-CN) · [更新与迁移](https://github.com/SELFEMO/homebrew-tap/wiki/Updates-and-Migration-zh-CN) · [软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)

@@ -1,4 +1,4 @@
-**English** · [简体中文](https://github.com/SELFEMO/homebrew-tap/wiki/Linux-Guide-zh-CN) · [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog)
+**English** · [简体中文](https://github.com/SELFEMO/homebrew-tap/wiki/Linux-Guide-zh-CN) · [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software)
 
 # Linux guide
 
@@ -11,7 +11,7 @@ uname -m
 brew --prefix
 ```
 
-Compare the architecture with the [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog). Run the matching install command. For a Formula, `brew info --formula ITEM` shows installation notes when you replace `ITEM` with its full name.
+Compare the architecture with the [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software). Run the matching install command. For a Formula, `brew info --formula ITEM` shows installation notes when you replace `ITEM` with its full name.
 
 ## Launch ClipAnchor
 
@@ -31,4 +31,4 @@ The launcher honors `CLIPANCHOR_DATA_DIR`. Otherwise it uses `${XDG_DATA_HOME:-$
 
 ---
 
-[Documentation](https://github.com/SELFEMO/homebrew-tap/wiki/Home) · [Updates and migration](https://github.com/SELFEMO/homebrew-tap/wiki/Updates-and-Migration) · [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)
+[Documentation](https://github.com/SELFEMO/homebrew-tap/wiki/Home) · [Updates and migration](https://github.com/SELFEMO/homebrew-tap/wiki/Updates-and-Migration) · [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)

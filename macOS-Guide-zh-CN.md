@@ -1,4 +1,4 @@
-[English](https://github.com/SELFEMO/homebrew-tap/wiki/macOS-Guide) · **简体中文** · [软件目录](https://github.com/SELFEMO/homebrew-tap/blob/main/README.zh-CN.md#catalog)
+[English](https://github.com/SELFEMO/homebrew-tap/wiki/macOS-Guide) · **简体中文** · [软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)
 
 # macOS 使用指南
 
@@ -6,7 +6,7 @@
 
 打开 **苹果菜单 → 关于本机**。看到“芯片”及 Apple 芯片型号时，选择 Apple Silicon。看到“处理器”及 Intel 型号时，选择 Intel。[Apple 机型识别指南](https://support.apple.com/zh-cn/116943)
 
-请在[软件目录](https://github.com/SELFEMO/homebrew-tap/blob/main/README.zh-CN.md#catalog)中找到对应平台。上游额外提供某个架构的 DMG，并不表示 Cask 已支持该架构。另请核对 [Homebrew 系统要求](https://docs.brew.sh/Installation)。
+请在[软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)中找到对应平台的 Homebrew 安装命令。上游额外提供某个架构的 DMG，并不表示 Cask 已支持该架构。另请核对 [Homebrew 系统要求](https://docs.brew.sh/Installation)。
 
 ## 安装与首次打开
 
@@ -26,4 +26,4 @@
 
 ---
 
-[文档首页](https://github.com/SELFEMO/homebrew-tap/wiki/Home-zh-CN) · [Linux 使用指南](https://github.com/SELFEMO/homebrew-tap/wiki/Linux-Guide-zh-CN) · [软件目录](https://github.com/SELFEMO/homebrew-tap/blob/main/README.zh-CN.md#catalog) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)
+[文档首页](https://github.com/SELFEMO/homebrew-tap/wiki/Home-zh-CN) · [Linux 使用指南](https://github.com/SELFEMO/homebrew-tap/wiki/Linux-Guide-zh-CN) · [软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)

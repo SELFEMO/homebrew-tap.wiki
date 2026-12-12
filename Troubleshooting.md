@@ -1,4 +1,4 @@
-**English** · [简体中文](https://github.com/SELFEMO/homebrew-tap/wiki/Troubleshooting-zh-CN) · [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog)
+**English** · [简体中文](https://github.com/SELFEMO/homebrew-tap/wiki/Troubleshooting-zh-CN) · [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software)
 
 # Troubleshooting
 
@@ -8,7 +8,7 @@
 | --- | --- |
 | Shell cannot find `brew` | Complete the installer’s shell setup and open a new terminal. See [Getting started](https://github.com/SELFEMO/homebrew-tap/wiki/Getting-Started). |
 | Cannot add the tap | Open [the repository](https://github.com/SELFEMO/homebrew-tap) and check GitHub connectivity. Use `brew tap` to list registered taps. |
-| Package not found | Run `brew update`. Compare the full name and package type with the [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog). |
+| Package not found | Run `brew update`. Compare the full name and package type with the [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software). |
 | Trust required | Review the recipe, then use the item-specific trust command in [Getting started](https://github.com/SELFEMO/homebrew-tap/wiki/Getting-Started). |
 | Wrong architecture | Compare About This Mac or `uname -m` with the catalog. A separate upstream download may target another CPU. |
 
@@ -24,7 +24,7 @@ For a 404, compare the recipe’s release tag and asset name with the upstream R
 
 ## Versions disagree
 
-Compare the upstream release, the linked recipe and local `brew info` output in that order. A failed upstream job leaves the recipe unchanged. If the recipe is newer than this catalog, check [Update README](https://github.com/SELFEMO/homebrew-tap/actions/workflows/update-readme.yml). An in-app update may change only the application.
+Compare the upstream release, the [Cask](https://github.com/SELFEMO/homebrew-tap/tree/main/Casks) or [Formula](https://github.com/SELFEMO/homebrew-tap/tree/main/Formula) in the tap and local `brew info` output in that order. A failed upstream job leaves the recipe unchanged. If the website lags behind the recipe, check [Deploy Pages](https://github.com/SELFEMO/homebrew-tap/actions/workflows/deploy-pages.yml). An in-app update may change only the application.
 
 ## Report a problem
 
@@ -32,4 +32,4 @@ For distribution issues send the OS, CPU, `brew --version`, package name, source
 
 ---
 
-[Documentation](https://github.com/SELFEMO/homebrew-tap/wiki/Home) · [Publishing and maintenance](https://github.com/SELFEMO/homebrew-tap/wiki/Publishing-and-Maintenance) · [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)
+[Documentation](https://github.com/SELFEMO/homebrew-tap/wiki/Home) · [Publishing and maintenance](https://github.com/SELFEMO/homebrew-tap/wiki/Publishing-and-Maintenance) · [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)

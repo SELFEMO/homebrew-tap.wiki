@@ -1,4 +1,4 @@
-**English** · [简体中文](https://github.com/SELFEMO/homebrew-tap/wiki/Getting-Started-zh-CN) · [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog)
+**English** · [简体中文](https://github.com/SELFEMO/homebrew-tap/wiki/Getting-Started-zh-CN) · [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software)
 
 # Getting started
 
@@ -17,7 +17,7 @@ The first command prints the installed Homebrew version. The second shows where 
 
 ## 2. Review the source
 
-Open the [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog) and select the Cask or Formula link. Check the upstream URL, the file it downloads and any installation steps. Homebrew recipes contain executable Ruby. Run the complete install command for your platform to register the tap as needed and trust only that item.
+Open the [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software) and identify the package name. Find the corresponding file in the [Cask](https://github.com/SELFEMO/homebrew-tap/tree/main/Casks) or [Formula](https://github.com/SELFEMO/homebrew-tap/tree/main/Formula) directory. Check the upstream URL, the file it downloads and any installation steps. Homebrew recipes contain executable Ruby. Run the complete install command for your platform to register the tap as needed and trust only that item.
 
 ## 3. Manage trust separately
 
@@ -39,4 +39,4 @@ Use `brew info --cask ITEM` or `brew info --formula ITEM` to review the source a
 
 ---
 
-[Documentation](https://github.com/SELFEMO/homebrew-tap/wiki/Home) · [macOS guide](https://github.com/SELFEMO/homebrew-tap/wiki/macOS-Guide) · [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)
+[Documentation](https://github.com/SELFEMO/homebrew-tap/wiki/Home) · [macOS guide](https://github.com/SELFEMO/homebrew-tap/wiki/macOS-Guide) · [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)

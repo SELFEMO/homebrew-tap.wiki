@@ -1,4 +1,4 @@
-**English** · [简体中文](https://github.com/SELFEMO/homebrew-tap/wiki/macOS-Guide-zh-CN) · [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog)
+**English** · [简体中文](https://github.com/SELFEMO/homebrew-tap/wiki/macOS-Guide-zh-CN) · [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software)
 
 # macOS guide
 
@@ -6,7 +6,7 @@
 
 Go to **Apple menu → About This Mac**. A **Chip** entry identifies Apple silicon. An Intel Mac lists **Processor**. [Apple’s identification guide](https://support.apple.com/en-us/116943)
 
-Find the matching row in the [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog). The existence of another DMG in a release does not establish support in a Cask. Check [Homebrew’s system requirements](https://docs.brew.sh/Installation) separately.
+Find the matching Homebrew command in the [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software). The existence of another DMG in a release does not establish support in a Cask. Check [Homebrew’s system requirements](https://docs.brew.sh/Installation) separately.
 
 ## Install and open
 
@@ -26,4 +26,4 @@ Quit the app. Back up ClipAnchor’s active data folder or any keys and original
 
 ---
 
-[Documentation](https://github.com/SELFEMO/homebrew-tap/wiki/Home) · [Linux guide](https://github.com/SELFEMO/homebrew-tap/wiki/Linux-Guide) · [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)
+[Documentation](https://github.com/SELFEMO/homebrew-tap/wiki/Home) · [Linux guide](https://github.com/SELFEMO/homebrew-tap/wiki/Linux-Guide) · [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)

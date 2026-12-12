@@ -1,4 +1,4 @@
-[English](https://github.com/SELFEMO/homebrew-tap/wiki/Troubleshooting) · **简体中文** · [软件目录](https://github.com/SELFEMO/homebrew-tap/blob/main/README.zh-CN.md#catalog)
+[English](https://github.com/SELFEMO/homebrew-tap/wiki/Troubleshooting) · **简体中文** · [软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)
 
 # 故障排查
 
@@ -8,7 +8,7 @@
 | --- | --- |
 | 终端找不到 `brew` | 完成安装器提示的 Shell 配置，重开终端。参阅[快速入门](https://github.com/SELFEMO/homebrew-tap/wiki/Getting-Started-zh-CN)。 |
 | 无法注册 Tap | 打开[仓库](https://github.com/SELFEMO/homebrew-tap)确认 GitHub 可访问。用 `brew tap` 查看已注册来源。 |
-| 找不到软件 | 执行 `brew update`，对照[软件目录](https://github.com/SELFEMO/homebrew-tap/blob/main/README.zh-CN.md#catalog)核实完整名称和安装类型。 |
+| 找不到软件 | 执行 `brew update`，对照[软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)核实完整名称和安装类型。 |
 | 提示未信任 | 查看配方，再按[快速入门](https://github.com/SELFEMO/homebrew-tap/wiki/Getting-Started-zh-CN)中的单项授权方式操作。 |
 | 架构不匹配 | 对照“关于本机”或 `uname -m` 的结果。上游单独提供的下载可能面向其他 CPU。 |
 
@@ -24,7 +24,7 @@
 
 ## 版本不一致
 
-按顺序对比上游发布、目录链接的配方和本地 `brew info` 输出。上游工作流失败时配方可能仍为旧版。配方已更新但目录未同步时，查看 [Update README](https://github.com/SELFEMO/homebrew-tap/actions/workflows/update-readme.yml)。应用内更新则可能只改变应用本身。
+按顺序对比上游发布、Tap 中的 [Cask](https://github.com/SELFEMO/homebrew-tap/tree/main/Casks) 或 [Formula](https://github.com/SELFEMO/homebrew-tap/tree/main/Formula)和本地 `brew info` 输出。上游工作流失败时配方可能仍为旧版。配方已更新但目录未同步时，查看 [Deploy Pages](https://github.com/SELFEMO/homebrew-tap/actions/workflows/deploy-pages.yml)。应用内更新则可能只改变应用本身。
 
 ## 如何反馈
 
@@ -32,4 +32,4 @@
 
 ---
 
-[文档首页](https://github.com/SELFEMO/homebrew-tap/wiki/Home-zh-CN) · [发布与维护](https://github.com/SELFEMO/homebrew-tap/wiki/Publishing-and-Maintenance-zh-CN) · [软件目录](https://github.com/SELFEMO/homebrew-tap/blob/main/README.zh-CN.md#catalog) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)
+[文档首页](https://github.com/SELFEMO/homebrew-tap/wiki/Home-zh-CN) · [发布与维护](https://github.com/SELFEMO/homebrew-tap/wiki/Publishing-and-Maintenance-zh-CN) · [软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)

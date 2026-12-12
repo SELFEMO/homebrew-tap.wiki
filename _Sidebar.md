@@ -2,7 +2,7 @@
 
 **English**
 
-- [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog)
+- [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software)
 - [Documentation](https://github.com/SELFEMO/homebrew-tap/wiki/Home)
 - [Getting started](https://github.com/SELFEMO/homebrew-tap/wiki/Getting-Started)
 - [macOS guide](https://github.com/SELFEMO/homebrew-tap/wiki/macOS-Guide)
@@ -13,7 +13,7 @@
 
 **简体中文**
 
-- [软件目录](https://github.com/SELFEMO/homebrew-tap/blob/main/README.zh-CN.md#catalog)
+- [软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)
 - [文档首页](https://github.com/SELFEMO/homebrew-tap/wiki/Home-zh-CN)
 - [快速入门](https://github.com/SELFEMO/homebrew-tap/wiki/Getting-Started-zh-CN)
 - [macOS 使用指南](https://github.com/SELFEMO/homebrew-tap/wiki/macOS-Guide-zh-CN)

@@ -1,4 +1,4 @@
-[English](https://github.com/SELFEMO/homebrew-tap/wiki/Getting-Started) · **简体中文** · [软件目录](https://github.com/SELFEMO/homebrew-tap/blob/main/README.zh-CN.md#catalog)
+[English](https://github.com/SELFEMO/homebrew-tap/wiki/Getting-Started) · **简体中文** · [软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)
 
 # 快速入门
 
@@ -17,7 +17,7 @@ brew --prefix
 
 ## 2. 核实软件来源
 
-打开[软件目录](https://github.com/SELFEMO/homebrew-tap/blob/main/README.zh-CN.md#catalog)，点击 Cask 或 Formula 链接，查看上游地址、下载文件和安装步骤。配方中含有会执行的 Ruby 代码。确认来源可信后，直接复制对应平台的完整安装命令，Homebrew 会按需注册 Tap 并仅信任该软件。
+打开[软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)，确认软件名称后，在 [Cask](https://github.com/SELFEMO/homebrew-tap/tree/main/Casks) 或 [Formula](https://github.com/SELFEMO/homebrew-tap/tree/main/Formula) 目录中打开对应配方，查看上游地址、下载文件和安装步骤。配方中含有会执行的 Ruby 代码。确认来源可信后，直接复制对应平台的完整安装命令，Homebrew 会按需注册 Tap 并仅信任该软件。
 
 ## 3. 单独管理信任
 
@@ -39,4 +39,4 @@ brew trust
 
 ---
 
-[文档首页](https://github.com/SELFEMO/homebrew-tap/wiki/Home-zh-CN) · [macOS 使用指南](https://github.com/SELFEMO/homebrew-tap/wiki/macOS-Guide-zh-CN) · [软件目录](https://github.com/SELFEMO/homebrew-tap/blob/main/README.zh-CN.md#catalog) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)
+[文档首页](https://github.com/SELFEMO/homebrew-tap/wiki/Home-zh-CN) · [macOS 使用指南](https://github.com/SELFEMO/homebrew-tap/wiki/macOS-Guide-zh-CN) · [软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)

@@ -1,8 +1,8 @@
-**English** · [简体中文](https://github.com/SELFEMO/homebrew-tap/wiki/Home-zh-CN) · [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog)
+**English** · [简体中文](https://github.com/SELFEMO/homebrew-tap/wiki/Home-zh-CN) · [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software)
 
 # SELFEMO Homebrew Tap · Documentation
 
-Use the official SELFEMO tap to install and manage software with Homebrew. Start with the [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog). Select a platform to jump to its install command, or select the package type to inspect the recipe before trusting it.
+Use the official SELFEMO tap to install and manage software with Homebrew. Start with the [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software). Filter by system, then check the Homebrew section on the product card for a compatible install command.
 
 ## Find a guide
 
@@ -17,10 +17,10 @@ Use the official SELFEMO tap to install and manage software with Homebrew. Start
 
 ## Reading the catalog
 
-A **Cask** describes how to install a packaged application. A **Formula** defines installation steps, which can include unpacking a prebuilt binary. A single project can use both. Read the row for your platform, since versions can differ.
+A **Cask** describes how to install a packaged application. A **Formula** defines installation steps, which can include unpacking a prebuilt binary. A single project can use both. Check the command for your platform. The download table also lists builds distributed outside Homebrew.
 
 The catalog reflects recipes on the tap’s default branch. A project may offer additional downloads on GitHub. For help using an app, open its project page from the catalog.
 
 ---
 
-[Getting started](https://github.com/SELFEMO/homebrew-tap/wiki/Getting-Started) · [Software catalog](https://github.com/SELFEMO/homebrew-tap/blob/main/README.md#catalog) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)
+[Getting started](https://github.com/SELFEMO/homebrew-tap/wiki/Getting-Started) · [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software) · [Tap Issues](https://github.com/SELFEMO/homebrew-tap/issues)
