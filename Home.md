@@ -2,7 +2,7 @@
 
 # SELFEMO Homebrew Tap · Documentation
 
-Use the official SELFEMO tap to install and manage software with Homebrew. Start with the [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software). Filter by system, then check the Homebrew section on the product card for a compatible install command.
+Use the official SELFEMO tap to install and manage software with Homebrew. The [software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software) shows all products by default. Choose a system and architecture to narrow both install commands and downloads. Select **Homebrew only** to hide direct downloads.
 
 ## Find a guide
 

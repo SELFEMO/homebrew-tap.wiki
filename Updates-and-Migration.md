@@ -4,7 +4,7 @@
 
 ## Manage one package
 
-Use the full name after `brew install` or `brew install --cask` in the [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software) in place of `ITEM`. Run `brew update` to refresh Homebrew and tap definitions. Choose the column for your installed package.
+Replace `ITEM` with the full name after `brew install --cask` or `brew install --formula` in the [software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software). Run `brew update` to refresh Homebrew and tap definitions. Choose the column for the recipe you installed.
 
 | Task | Cask | Formula |
 | --- | --- | --- |

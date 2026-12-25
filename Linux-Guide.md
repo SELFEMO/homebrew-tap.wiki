@@ -11,11 +11,22 @@ uname -m
 brew --prefix
 ```
 
-Compare the architecture with the [Software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software). Run the matching install command. For a Formula, `brew info --formula ITEM` shows installation notes when you replace `ITEM` with its full name.
+Select Linux and your architecture in the [software catalog](https://selfemo.github.io/homebrew-tap/?lang=en#software). Choose ARM64 if `uname -m` reports `aarch64`. Keep the recipe type in the full command.
+
+| Application | Architecture | Install |
+| --- | --- | --- |
+| ClipAnchor | ARM64 / x86_64 | `brew install --formula selfemo/tap/clipanchor` |
+| Privacy Watermark Codec | ARM64 / x86_64 | `brew install --cask selfemo/tap/privacy-watermark-codec` |
+
+## Launch Privacy Watermark Codec
+
+The [Linux Cask](https://github.com/SELFEMO/homebrew-tap/blob/main/Casks/privacy-watermark-codec.rb) extracts a DEB and installs a desktop entry. Install your distribution’s GTK 3 and WebKitGTK 4.1 runtime libraries, then run `privacy-watermark-codec` in a graphical session.
 
 ## Launch ClipAnchor
 
-The [Formula](https://github.com/SELFEMO/homebrew-tap/blob/main/Formula/clipanchor.rb) extracts a DEB into Homebrew’s installation tree. The desktop app uses the distribution’s GTK 3, WebKitGTK 4.1 and Ayatana AppIndicator libraries. Debian-family package names include `libgtk-3-0`, `libwebkit2gtk-4.1-0` and `libayatana-appindicator3-1`. Use your distribution’s equivalents.
+The [Formula](https://github.com/SELFEMO/homebrew-tap/blob/main/Formula/clipanchor.rb) selects the ARM64 or x86_64 DEB, verifies the executable’s architecture and installs it under Homebrew’s prefix. Both processors use the same `--formula` command.
+
+The desktop app uses the distribution’s GTK 3, WebKitGTK 4.1 and Ayatana AppIndicator libraries. Debian-family package names include `libgtk-3-0`, `libwebkit2gtk-4.1-0` and `libayatana-appindicator3-1`. Use your distribution’s equivalents.
 
 Run this in a graphical session to see any loader errors.
 

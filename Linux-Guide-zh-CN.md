@@ -11,11 +11,22 @@ uname -m
 brew --prefix
 ```
 
-对照[软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)确认处理器架构，复制匹配的安装命令。安装 Formula 后，将 `ITEM` 换成完整软件名，用 `brew info --formula ITEM` 查看运行说明。
+在[软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)中选择 Linux 和你的处理器架构。若 `uname -m` 显示 `aarch64`，请选择 ARM64。复制命令时请保留配方类型。
+
+| 软件 | 架构 | 安装命令 |
+| --- | --- | --- |
+| ClipAnchor | ARM64 / x86_64 | `brew install --formula selfemo/tap/clipanchor` |
+| Privacy Watermark Codec | ARM64 / x86_64 | `brew install --cask selfemo/tap/privacy-watermark-codec` |
+
+## 启动 Privacy Watermark Codec
+
+[Linux Cask](https://github.com/SELFEMO/homebrew-tap/blob/main/Casks/privacy-watermark-codec.rb) 会解包 DEB 并安装桌面入口。请先安装发行版提供的 GTK 3 和 WebKitGTK 4.1 运行库，再在图形会话的终端中运行 `privacy-watermark-codec`。
 
 ## 启动 ClipAnchor
 
-[Formula](https://github.com/SELFEMO/homebrew-tap/blob/main/Formula/clipanchor.rb) 将 DEB 解包到 Homebrew 安装目录。桌面应用使用发行版的 GTK 3、WebKitGTK 4.1 和 Ayatana AppIndicator。Debian 系常见包名为 `libgtk-3-0`、`libwebkit2gtk-4.1-0` 和 `libayatana-appindicator3-1`。其他发行版请选用对应的运行库。
+[Formula](https://github.com/SELFEMO/homebrew-tap/blob/main/Formula/clipanchor.rb) 会选择 ARM64 或 x86_64 对应的 DEB，核对可执行文件的架构后安装到 Homebrew 目录。两种架构使用同一条 `--formula` 命令。
+
+桌面应用使用发行版的 GTK 3、WebKitGTK 4.1 和 Ayatana AppIndicator。Debian 系常见包名为 `libgtk-3-0`、`libwebkit2gtk-4.1-0` 和 `libayatana-appindicator3-1`。其他发行版请选用对应的运行库。
 
 在图形会话的终端内启动，便于查看动态库加载错误。
 

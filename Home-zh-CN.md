@@ -2,7 +2,7 @@
 
 # SELFEMO Homebrew Tap · 文档首页
 
-这里介绍如何使用 Homebrew 安装和管理 SELFEMO 的软件。先打开[软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)，按系统筛选，再到产品卡片的“通过 Homebrew 安装”区域查找匹配的命令。
+这里介绍如何使用 Homebrew 安装和管理 SELFEMO 的软件。[软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)默认展示全部软件。选择系统和架构后，安装命令与下载列表会一起筛选。勾选“仅 Homebrew”可隐藏直接下载的安装包。
 
 ## 按任务查找
 

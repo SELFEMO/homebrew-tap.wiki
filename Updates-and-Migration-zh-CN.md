@@ -4,7 +4,7 @@
 
 ## 管理单个软件
 
-将 `ITEM` 换成[软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)中 `brew install` 或 `brew install --cask` 后面的完整名称。先用 `brew update` 刷新 Homebrew 与配方索引，再按安装类型选择命令。
+将 `ITEM` 换成[软件目录](https://selfemo.github.io/homebrew-tap/?lang=zh#software)中 `brew install --cask` 或 `brew install --formula` 后面的完整名称。先用 `brew update` 刷新 Homebrew 与配方索引，再按安装时使用的配方类型选择命令。
 
 | 操作 | Cask | Formula |
 | --- | --- | --- |

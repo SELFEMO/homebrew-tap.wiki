@@ -14,22 +14,28 @@
 
 ## 各项目的发布规则
 
-- [ClipAnchor](https://github.com/SELFEMO/ClipAnchor/blob/main/scripts/homebrew.mjs) 核对标签与 Cargo 版本，分别处理 `ClipAnchor_macOS_arm64.dmg` 和 `ClipAnchor_Linux_x64.deb`。若两端均计划发布，请分别核对配方。当前 main 工作流读取 GitHub 摘要，无需 `SHA256SUMS`。标签加 `-rebuild` 后，Cask 版本为 `X.Y.Z,1`，Formula 增加 `revision 1`。
-- [Privacy Watermark Codec](https://github.com/SELFEMO/privacy_watermark_codec/blob/main/.github/workflows/homebrew.yml) 需要同时提供 `privacy-watermark-codec-macos-arm64.dmg` 和 `privacy-watermark-codec-macos-x64.dmg`，两个架构各用独立摘要，共用一份 Cask。额外上传资产不会自动生成其他配方。
+- [ClipAnchor](https://github.com/SELFEMO/ClipAnchor/blob/main/scripts/homebrew.mjs) 核对正式标签与 Cargo 版本。macOS Cask 需要 `ClipAnchor_macOS_arm64.dmg` 和 `ClipAnchor_macOS_x64.dmg` 齐备。Linux Formula 分别更新 `ClipAnchor_Linux_arm64.deb` 和 `ClipAnchor_Linux_x64.deb`。缺包或上传未完成时，该架构保留原有的版本、URL 和摘要。工作流成功后也要分别核对两种架构。
+- [Privacy Watermark Codec](https://github.com/SELFEMO/privacy_watermark_codec/blob/main/.github/workflows/homebrew.yml) 核对标签与 Tauri 配置。一份 Cask 需要四个安装包，文件名前缀均为 `privacy-watermark-codec-`，后缀分别为 `macos-arm64.dmg`、`macos-x64.dmg`、`linux-arm64.deb` 和 `linux-x64.deb`。四份摘要齐备后才能更新。
+
+两个工作流都读取 GitHub 为每个资产提供的 SHA-256 摘要。修复安装包时请发布新补丁版本，保留原标签下的文件。
 
 ## 补传资产后恢复同步
 
 [发布事件](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#release)发生后，补传资产不会自动重放事件。先确认缺失的资产已上传完成。避免在同一标签下替换已发布的安装包。
 
-- ClipAnchor 打开 [Publish ClipAnchor to Homebrew](https://github.com/SELFEMO/ClipAnchor/actions/workflows/homebrew.yml)，选择 **Run workflow**，分支选择 `main`，在 `release_tag` 中填写已有的完整标签。该入口使用当前同步脚本，从原标签读取 Cargo 版本。
-- 水印项目打开对应发布的 [Update Homebrew Cask](https://github.com/SELFEMO/privacy_watermark_codec/actions/workflows/homebrew.yml) 失败记录，选择 **Re-run failed jobs**。任务会重新读取资产。[重跑仍使用原提交](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/re-run-workflows-and-jobs)。
-- 若其他项目先行发布导致推送被拒，请核实 Tap 最新内容，再重新执行相应的上游同步。禁止强推。重新生成目录无法补回未推送的配方。
+打开 [Publish ClipAnchor to Homebrew](https://github.com/SELFEMO/ClipAnchor/actions/workflows/homebrew.yml) 或 [Update Homebrew Cask](https://github.com/SELFEMO/privacy_watermark_codec/actions/workflows/homebrew.yml)，选择 **Run workflow** 和 `main` 分支，在 `release_tag` 中填写已发布的完整标签。该入口使用当前同步逻辑，读取原标签对应的源码版本。[重跑旧任务仍会使用原提交](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/re-run-workflows-and-jobs)。
+
+若其他项目先行发布导致推送被拒，请核实 Tap 最新内容，再重新执行相应的上游同步。禁止强推。重新生成目录无法补回未推送的配方。
 
 ## 接入软件与刷新目录
 
 在 `Casks/` 或 `Formula/` 中以小写 token 命名文件。Cask 声明或 Formula 类名应与文件名对应。提供明确的版本、简介、主页、下载地址、摘要及系统与架构限制。同一产品的不同平台沿用相同的 token 和上游仓库。
 
-生成器静态读取 Ruby 文本。复杂条件可能导致网站省略安装命令，请核对配方与 `scripts/catalog.mjs` 的解析逻辑。可在该脚本的 `translations` 中添加中文简介，缺少翻译时沿用原文。
+[目录脚本](https://github.com/SELFEMO/homebrew-tap/blob/main/scripts/catalog.mjs) 静态读取 Ruby 文本。用 `depends_on :macos`、`depends_on :linux` 或分系统的 `on_macos`、`on_linux` 代码块声明目标系统。单个安装包需声明架构，多架构 Cask 按 URL 变体分别填写[对应平台的 SHA-256](https://docs.brew.sh/Cask-Cookbook#handling-different-system-configurations)。
+
+双架构 Linux Formula 使用 `depends_on :linux`，在 [`on_arm` 和 `on_intel` 两个代码块](https://docs.brew.sh/Formula-Cookbook#handling-different-system-configurations)中分别填写 `url`、`version` 和 `sha256`。展厅合并同版信息，版本不同时会在对应架构旁标明版本。所有系统都按配方类型使用 `--cask` 或 `--formula`。图标和双语简介在 `scripts/build-pages.mjs` 中维护。
+
+软件、平台或命令变化时，请手工更新两份 README 中 `<!-- catalog:start -->` 与 `<!-- catalog:end -->` 之间的表格。每行对应一份配方在一个系统上的安装方式，省略版本号。[双语目录检查](https://github.com/SELFEMO/homebrew-tap/actions/workflows/check-catalog.yml) 会在推送至 `main` 和提交拉取请求时列出过期行和预期行。它不写回仓库，独立于 Pages 部署运行。
 
 在 Tap 根目录使用 Node.js 24 运行
 
@@ -37,9 +43,9 @@
 node scripts/build-pages.mjs --offline
 ```
 
-打开 `docs/index.html` 预览网站。离线构建不会查询发布资产，生成的 `docs/catalog.js` 已由 Git 忽略。
+该命令检查两份表格并生成 Git 忽略的 `docs/catalog.js`。打开 `docs/index.html` 预览网站。离线模式保留对应标签的发布页链接，不查询发布资产。
 
-将 Pages 发布源设为 **GitHub Actions**。`main` 上的配方、网站文件或目录脚本变化会触发 **Deploy Pages**。工作流按配方对应的标签查询发布资产并部署网站。如果只补传了安装包，配方没有变化，可在 `main` 手动运行该工作流。使用方式变化时，手动更新双语 README 和独立 Wiki。
+将 Pages 发布源设为 **GitHub Actions**。`main` 上的配方、网站文件或目录脚本变化会触发 **Deploy Pages**。部署前会核对发布标签、资产 URL、系统、架构和 SHA-256。查询失败、必要资产缺失或信息不符时，构建会停止，线上保留上一版展厅。如果只补传了额外的安装包，配方没有变化，可在 `main` 手动运行 **Deploy Pages**。
 
 ---
 
